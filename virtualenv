@@ -1,0 +1,9 @@
+pip install --user virtualenv
+virtualenv myenv
+python -m venv myenv
+source myenv/bin/activate
+
+pip install --user ipykernel
+python -m ipykernel install --user --name=myenv
+jupyter kernelspec list
+jupyter kernelspec uninstall myenv
